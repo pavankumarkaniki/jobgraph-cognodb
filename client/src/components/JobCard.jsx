@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 import { Link } from "react-router-dom";
+import JobSearch from './JobSearch.jsx'
 
 class JobCard extends Component {
   render() {
@@ -29,6 +30,7 @@ class JobCard extends Component {
         >
           View Job
         </Link>
+        <JobSearch/>
       </div>
     );
   }
